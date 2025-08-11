@@ -106,6 +106,7 @@ No direct `window` access on import. When not in a browser, changes write to an 
 
 - `useQueryRef(name, options)` -> `ref` with `.sync()`
 - `useQueryReactive(schema)` -> `{ state, batch, sync }`
+- `saveHistory(queryChanges, { history?: 'replace' | 'push' })` -> write query updates via History API
 
 See `src/` for full types and options.
 
